@@ -1,0 +1,24 @@
+{
+    "button_a": "Flip Card",
+    "button_b": "Undo",
+    "button_x": "Nothing",
+    "button_y": "Nothing",
+    "dpad_up": "Good",
+    "dpad_down": "Again",
+    "dpad_left": "Hard",
+    "dpad_right": "Easy",
+    "left_shoulder": "Nothing",
+    "right_shoulder": "Nothing",
+    "left_trigger": "Nothing",
+    "right_trigger": "Nothing",
+    "left_thumbstick": "Nothing",
+    "right_thumbstick": "Nothing",
+    "options": "Nothing",
+    "menu": "Nothing",
+    "custom_keys": {
+        "Custom 1": "",
+        "Custom 2": "",
+        "Custom 3": "",
+        "Custom 4": ""
+    }
+}
